@@ -1,0 +1,31 @@
+-- =====================================================================
+-- FreshFarm Orbit - Optional manual seed reference
+-- =====================================================================
+-- The backend already seeds demo data automatically on first run via
+-- DataSeeder.java (a Spring CommandLineRunner) - you do NOT need to run
+-- this file for the app to work.
+--
+-- This file is provided only as a plain-SQL reference of what gets
+-- created, useful if you want to inspect/replicate data outside the app,
+-- or seed a database that Hibernate created but the Spring app hasn't
+-- started yet (e.g. for direct MySQL Workbench / viva demonstration).
+--
+-- Passwords in the app are stored BCrypt-hashed, not in plain text.
+-- Demo login credentials (created by DataSeeder):
+--
+--   Admin:    admin@freshfarmorbit.com    / Admin@123
+--   Farmer 1: ramesh.farmer@freshfarmorbit.com  / Farmer@123   (VERIFIED)
+--   Farmer 2: lakshmi.farmer@freshfarmorbit.com / Farmer@123   (VERIFIED)
+--   Farmer 3: suresh.farmer@freshfarmorbit.com  / Farmer@123   (PENDING)
+--   Customer: anjali@example.com / Customer@123
+--   Customer: vikram@example.com / Customer@123
+--
+-- Sample categories seeded: Rice, Pulses, Groundnuts, Spices, Millets,
+-- Vegetables, Fruits, Organic Products.
+--
+-- Sample products seeded: Organic Sona Masoori Rice, Farm Fresh Groundnuts,
+-- Finger Millet (Ragi), Turmeric Powder, Guntur Chilli Powder, Fresh Tomatoes.
+--
+-- A completed order + 5-star review is also seeded for Organic Sona Masoori
+-- Rice so the review/rating UI has data to display immediately.
+-- =====================================================================
